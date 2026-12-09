@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "currentPageId": "page-xlnu3mmg",
+  "currentPageId": "page-axceaypq",
   "pages": [
     {
       "id": "home",
@@ -10,7 +10,7 @@
     },
     {
       "id": "page-62h76xlb",
-      "title": "Bella Germaniae — Venere in Pesci di Max Mohr",
+      "title": "Venere in Pesci",
       "slug": "venere-in-pesci",
       "parentId": null
     },
@@ -22,7 +22,7 @@
     },
     {
       "id": "page-xlnu3mmg",
-      "title": "Bella Germaniae — Donna senza remore",
+      "title": "Donna senza remore",
       "slug": "donna-senza-remore",
       "parentId": null
     },
